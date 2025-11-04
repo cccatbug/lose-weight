@@ -14,3 +14,13 @@
 .cxx
 local.properties
 
+# 构建产物
+app/build/
+app/.cxx/
+app/.gradle/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
