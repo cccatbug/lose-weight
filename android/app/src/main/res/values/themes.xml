@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <!-- 使用 NoActionBar 主题，因为我们在布局中使用自定义 Toolbar -->
+    <style name="Theme.LoseWeight" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- 明确禁用 ActionBar -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorAccent">@color/accent</item>
+        <!-- Background color. -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/primary</item>
+    </style>
+    
+    <style name="Theme.LoseWeight.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+    
+    <style name="Theme.LoseWeight.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+</resources>

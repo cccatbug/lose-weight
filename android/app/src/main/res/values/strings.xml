@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">情侣体重记录</string>
+    <string name="my_weight">我的体重</string>
+    <string name="partner_weight">TA的体重</string>
+    <string name="add_weight">添加体重</string>
+    <string name="certify">认证</string>
+    <string name="create_code">创建口令码</string>
+    <string name="join_code">输入口令码</string>
+    <string name="code_hint">请输入6位口令码</string>
+    <string name="username">用户名</string>
+    <string name="username_hint">请输入用户名</string>
+    <string name="height">身高 (cm)</string>
+    <string name="height_hint">请输入身高</string>
+    <string name="weight">体重 (kg)</string>
+    <string name="weight_hint">请输入体重</string>
+    <string name="submit">提交</string>
+    <string name="cancel">取消</string>
+    <string name="save">保存</string>
+    <string name="edit_profile">编辑资料</string>
+    <string name="no_data">暂无数据</string>
+    <string name="no_couple">还未认证情侣关系</string>
+    <string name="code_created">口令码已创建: %1$s</string>
+    <string name="code_join_success">认证成功！</string>
+    <string name="code_join_failed">认证失败，请检查口令码</string>
+</resources>
