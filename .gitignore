@@ -21,3 +21,22 @@ Thumbs.db
 *.tmp
 *.temp
 
+# Android 构建产物
+android/app/build/
+android/app/.cxx/
+android/.gradle/
+android/app/.gradle/
+android/build/
+android/.idea/
+android/local.properties
+
+# Rust 构建产物
+server/target/
+server/Cargo.lock
+server/*.db
+server/*.db-shm
+server/*.db-wal
+
+# 其他
+*.apk
+*.aab
